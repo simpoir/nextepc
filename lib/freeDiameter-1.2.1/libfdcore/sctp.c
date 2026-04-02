@@ -597,10 +597,10 @@ static int fd_setsockopt_prebind(int sk)
 	
 	#ifdef SCTP_RECVRCVINFO /* Replaces SCTP_SNDRCV */
 	{
-		int bool = 1;
+		int bool_value = 1;
 		
 		/* Set the option to the socket */
-		CHECK_SYS(  setsockopt(sk, IPPROTO_SCTP, SCTP_RECVRCVINFO, &bool, sizeof(bool))  );
+		CHECK_SYS(  setsockopt(sk, IPPROTO_SCTP, SCTP_RECVRCVINFO, &bool_value, sizeof(bool_value))  );
 		
 	}
 	#else /* SCTP_RECVRCVINFO */
