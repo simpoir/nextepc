@@ -305,7 +305,7 @@ skip:			;
 	FILE *fp;
 	char *basename = "/sys/module/ipfw_mod/parameters/";
 	char filename[256];	/* full filename */
-	char *varp;
+	const char *varp;
 	int ret = 0;		/* return value */
 	int d;
 
